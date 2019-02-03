@@ -1,1 +1,1 @@
-@Copywrite Comfy Coder 2019
+@Copyright 2019 - Comfy Coder
